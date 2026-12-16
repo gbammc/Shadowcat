@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Shadowcat for macOS</title>
+    <link>https://raw.githubusercontent.com/gbammc/Shadowcat/refs/heads/master/releases/appcast.xml</link>
+    <description>Shadowcat macOS updates</description>
+    <sparkle:bundleIdentifier>me.alvinzhu.Shadowcat</sparkle:bundleIdentifier>
+    <item>
+      <title>Shadowcat 1.0.4</title>
+      <description sparkle:format="markdown">Shadowcat 1.0.4 适用于 Apple Silicon Mac，需要 macOS 26 或更高版本。安装包已通过 Apple 公证。
+
+- 支持 Shadowsocks 节点、HTTPS 订阅和兼容的 sing-box JSON 配置。
+- 可预演分流规则、查看连接活动，并为浏览器和命令行启用本机 HTTP 或 SOCKS5 代理。
+- 公开版通过 GitHub 获取签名更新，无需配置 GitHub 令牌。
+
+解压后将 Shadowcat 拖入「应用程序」，首次连接时按系统提示授权系统扩展和 VPN。请自备节点或订阅。
+
+从旧私有版迁移时，请先在旧版的「配置更新凭据…」中移除旧凭据，并在 GitHub 撤销不再使用的令牌，再手动安装公开版。
+</description>
+      <pubDate>Wed, 16 Dec 2026 14:36:58 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/gbammc/Shadowcat/releases/download/v1.0.4/Shadowcat-1.0.4-macOS-arm64.tar.xz" length="23610504" type="application/x-xz" sparkle:edSignature="J3Fmw7X7q33o9v9EQlzjxJp6zQ1pY2PWVa0DYG5keFBMbumeOUT5q9Lq+MbthHPVUw/vLi8lRZHZ1qDlbclMBA=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: +ACnwtm/wGFSnHwgYnu+Q+PXl7NXPNq6OnknDMH8KDgISvqr70QwBW5R4+hYQTDw9wg7yQVYlHf774h6wVaaDw==
+length: 2094
+-->

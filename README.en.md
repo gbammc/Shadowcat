@@ -15,7 +15,7 @@ Shadowcat uses SwiftUI, Apple Network Extension and sing-box. Preview how a doma
 
 | Platform | Requirements | Distribution |
 | --- | --- | --- |
-| Mac | Apple Silicon, macOS 26+ | Build from source. A signed installer is pending and will be published on [GitHub Releases](https://github.com/gbammc/Shadowcat/releases). |
+| Mac | Apple Silicon, macOS 26+ | [Download the signed and notarized Mac app](https://github.com/gbammc/Shadowcat/releases/latest) or [build from source](docs/build.md). |
 | iPhone and iPad | iOS or iPadOS 26.6+ | **TestFlight only. Testing is not open yet.** Check the [website](https://alvinzhu.me/shadowcat/#install) for availability. |
 
 Bring your own Shadowsocks node, HTTPS subscription or compatible sing-box JSON configuration. Shadowcat does not supply servers or subscriptions.

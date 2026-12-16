@@ -25,7 +25,7 @@ Shadowcat 使用 SwiftUI 和 Apple Network Extension，基于 sing-box 处理网
 
 | 平台 | 系统要求 | 获取方式 |
 | --- | --- | --- |
-| Mac | Apple Silicon，macOS 26 或更高 | [从源码构建](docs/build.md)。签名安装包待发布，将提供于 [GitHub Releases](https://github.com/gbammc/Shadowcat/releases)。 |
+| Mac | Apple Silicon，macOS 26 或更高 | [下载已签名并公证的 Mac 版](https://github.com/gbammc/Shadowcat/releases/latest)，或[从源码构建](docs/build.md)。 |
 | iPhone 和 iPad | iOS / iPadOS 26.6 或更高 | **仅通过 TestFlight 分发，测试尚未开放。** 邀请链接将公布在[官网](https://alvinzhu.me/shadowcat/#install)。 |
 
 Shadowcat 不提供节点或订阅。请准备自己的 Shadowsocks 节点、HTTPS 订阅或兼容的 sing-box JSON 配置。
