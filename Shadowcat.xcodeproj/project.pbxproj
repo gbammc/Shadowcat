@@ -1,0 +1,838 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2B7496A408C57585C518AE4D /* TunnelConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07049F5A3F74A57DB8FB1B0 /* TunnelConfiguration.swift */; };
+		5125500D2099785192330439 /* TunnelConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07049F5A3F74A57DB8FB1B0 /* TunnelConfiguration.swift */; };
+		57439B8B977856FEE0B44FD7 /* SingBoxPlatform.swift in Sources */ = {isa = PBXBuildFile; fileRef = F939A342D9876583C39CDF25 /* SingBoxPlatform.swift */; };
+		81F25391B39576EBCC8CD2EA /* ShadowcatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82336D3E0E8EFE1E6BB6519B /* ShadowcatApp.swift */; };
+		88FD97B246C008F06C8ECB32 /* Libbox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B50EDDBAB5F9E7C9A2B597F /* Libbox.xcframework */; };
+		905C823689BD43FDA7508B25 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 2DBC884BE4C84784A974BFD2 /* AppIcon.icon */; };
+		B07654114321000000000015 /* ProxyConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000001 /* ProxyConfiguration.swift */; };
+		B07654114321000000000016 /* ProxyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000002 /* ProxyStore.swift */; };
+		B07654114321000000000017 /* RoutingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000003 /* RoutingView.swift */; };
+		B07654114321000000000018 /* TunnelDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000004 /* TunnelDiagnostics.swift */; };
+		B07654114321000000000019 /* Resources/geoip-cn.srs in Resources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000005 /* Resources/geoip-cn.srs */; };
+		B0765411432100000000001A /* Resources/geoip-other.srs in Resources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000006 /* Resources/geoip-other.srs */; };
+		B07654114321000000000029 /* GeoIPData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000028 /* GeoIPData.swift */; };
+		B07654114321000000000031 /* Resources/Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000030 /* Resources/Localizable.xcstrings */; };
+		B07654114321000000000050 /* Libbox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B50EDDBAB5F9E7C9A2B597F /* Libbox.xcframework */; };
+		B07654114321000000000081 /* AppPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000083 /* AppPresentation.swift */; };
+		B07654114321000000000082 /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000084 /* ConnectionView.swift */; };
+		B07654114321000000000085 /* NodesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07654114321000000000086 /* NodesView.swift */; };
+		B076541143210000000000A0 /* BrandDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B0 /* BrandDesignSystem.swift */; };
+		B076541143210000000000A1 /* MacDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B1 /* MacDesignSystem.swift */; platformFilter = macos; };
+		B076541143210000000000A2 /* MacWorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B2 /* MacWorkspaceView.swift */; platformFilter = macos; };
+		B076541143210000000000A3 /* MacOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B3 /* MacOverviewView.swift */; platformFilter = macos; };
+		B076541143210000000000A4 /* MacNodesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B4 /* MacNodesView.swift */; platformFilter = macos; };
+		B076541143210000000000A5 /* MacRoutingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B5 /* MacRoutingView.swift */; platformFilter = macos; };
+		B076541143210000000000A6 /* MacActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B076541143210000000000B6 /* MacActivityView.swift */; platformFilter = macos; };
+		B265F09430BBDAA800C8F88F /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B265F09330BBDAA800C8F88F /* Launch Screen.storyboard */; platformFilter = ios; };
+		B75BE603426CB9AC03A449A4 /* TunnelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D393EAB701C155B6BC57F8C /* TunnelController.swift */; };
+		DFA7170E445E4D31D00D3545 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0DE8B64E930587C8E01AAF /* PacketTunnelProvider.swift */; };
+		E1911B8A23674588000CF4A4 /* ShadowcatTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E1911B8223674588000CF4A4 /* ShadowcatTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E1E0D7802157787A0012D78E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E1E0D77F2157787A0012D78E /* Assets.xcassets */; };
+		F471A001D582000000000001 /* ShadowcatUpdater in Frameworks */ = {isa = PBXBuildFile; platformFilter = macos; productRef = F471A001D582000000000002 /* ShadowcatUpdater */; };
+		F471A001D582000000000010 /* CommandConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F471A001D582000000000011 /* CommandConnection.swift */; platformFilter = macos; };
+		F471A001D582000000000012 /* CommandConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = F471A001D582000000000011 /* CommandConnection.swift */; };
+		F471A001D582000000000013 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = F471A001D582000000000014 /* main.swift */; };
+		F471A001D582000000000015 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0DE8B64E930587C8E01AAF /* PacketTunnelProvider.swift */; };
+		F471A001D582000000000016 /* SingBoxPlatform.swift in Sources */ = {isa = PBXBuildFile; fileRef = F939A342D9876583C39CDF25 /* SingBoxPlatform.swift */; };
+		F471A001D582000000000017 /* TunnelConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07049F5A3F74A57DB8FB1B0 /* TunnelConfiguration.swift */; };
+		F471A001D582000000000018 /* Libbox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B50EDDBAB5F9E7C9A2B597F /* Libbox.xcframework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E1911B8823674588000CF4A4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E1E0D76D215778790012D78E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1911B8123674588000CF4A4;
+			remoteInfo = ShadowcatTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E164C1222174F4C800752145 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E1911B8A23674588000CF4A4 /* ShadowcatTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2DBC884BE4C84784A974BFD2 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		4D393EAB701C155B6BC57F8C /* TunnelController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TunnelController.swift; sourceTree = "<group>"; };
+		7B50EDDBAB5F9E7C9A2B597F /* Libbox.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = Libbox.xcframework; path = build/libbox/Libbox.xcframework; sourceTree = SOURCE_ROOT; };
+		82336D3E0E8EFE1E6BB6519B /* ShadowcatApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShadowcatApp.swift; sourceTree = "<group>"; };
+		B07654114321000000000001 /* ProxyConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyConfiguration.swift; sourceTree = "<group>"; };
+		B07654114321000000000002 /* ProxyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProxyStore.swift; sourceTree = "<group>"; };
+		B07654114321000000000003 /* RoutingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutingView.swift; sourceTree = "<group>"; };
+		B07654114321000000000004 /* TunnelDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelDiagnostics.swift; sourceTree = "<group>"; };
+		B07654114321000000000005 /* Resources/geoip-cn.srs */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Resources/geoip-cn.srs"; sourceTree = "<group>"; };
+		B07654114321000000000006 /* Resources/geoip-other.srs */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Resources/geoip-other.srs"; sourceTree = "<group>"; };
+		B07654114321000000000028 /* GeoIPData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoIPData.swift; sourceTree = "<group>"; };
+		B07654114321000000000030 /* Resources/Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Resources/Localizable.xcstrings; sourceTree = "<group>"; };
+		B07654114321000000000083 /* AppPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPresentation.swift; sourceTree = "<group>"; };
+		B07654114321000000000084 /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+		B07654114321000000000086 /* NodesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodesView.swift; sourceTree = "<group>"; };
+		B076541143210000000000B0 /* BrandDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandDesignSystem.swift; sourceTree = "<group>"; };
+		B076541143210000000000B1 /* MacDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDesignSystem.swift; sourceTree = "<group>"; };
+		B076541143210000000000B2 /* MacWorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacWorkspaceView.swift; sourceTree = "<group>"; };
+		B076541143210000000000B3 /* MacOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacOverviewView.swift; sourceTree = "<group>"; };
+		B076541143210000000000B4 /* MacNodesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacNodesView.swift; sourceTree = "<group>"; };
+		B076541143210000000000B5 /* MacRoutingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRoutingView.swift; sourceTree = "<group>"; };
+		B076541143210000000000B6 /* MacActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacActivityView.swift; sourceTree = "<group>"; };
+		B265F09330BBDAA800C8F88F /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		D07049F5A3F74A57DB8FB1B0 /* TunnelConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TunnelConfiguration.swift; sourceTree = "<group>"; };
+		DA0DE8B64E930587C8E01AAF /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		E1911B8223674588000CF4A4 /* ShadowcatTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShadowcatTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1911B8623674588000CF4A4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E1911B8723674588000CF4A4 /* ShadowcatTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShadowcatTunnel.entitlements; sourceTree = "<group>"; };
+		B07654114321000000000087 /* ShadowcatTunnel-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "ShadowcatTunnel-macOS.entitlements"; sourceTree = "<group>"; };
+		B07654114321000000000088 /* Shadowcat-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Shadowcat-macOS.entitlements"; sourceTree = "<group>"; };
+		B07654114321000000000089 /* Info-macOS.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info-macOS.plist"; sourceTree = "<group>"; };
+		E1AB4B4D21E25DBB003CE774 /* Shadowcat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Shadowcat.entitlements; sourceTree = "<group>"; };
+		E1E0D775215778790012D78E /* Shadowcat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shadowcat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1E0D77F2157787A0012D78E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E1E0D7842157787A0012D78E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F939A342D9876583C39CDF25 /* SingBoxPlatform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SingBoxPlatform.swift; sourceTree = "<group>"; };
+		F471A001D582000000000011 /* CommandConnection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemExtension/CommandConnection.swift; sourceTree = "<group>"; };
+		F471A001D582000000000014 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemExtension/main.swift; sourceTree = "<group>"; };
+		F471A001D582000000000019 /* me.alvinzhu.Shadowcat.SystemTunnel.systemextension */ = {isa = PBXFileReference; explicitFileType = wrapper.system-extension; includeInIndex = 0; path = me.alvinzhu.Shadowcat.SystemTunnel.systemextension; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E1911B7F23674588000CF4A4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88FD97B246C008F06C8ECB32 /* Libbox.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1E0D772215778790012D78E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F471A001D582000000000001 /* ShadowcatUpdater in Frameworks */,
+				B07654114321000000000050 /* Libbox.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F471A001D58200000000001A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F471A001D582000000000018 /* Libbox.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B558242C45574FB7E2BCA9DE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7B50EDDBAB5F9E7C9A2B597F /* Libbox.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E1911B8323674588000CF4A4 /* ShadowcatTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				E1911B8623674588000CF4A4 /* Info.plist */,
+				E1911B8723674588000CF4A4 /* ShadowcatTunnel.entitlements */,
+				B07654114321000000000087 /* ShadowcatTunnel-macOS.entitlements */,
+				F471A001D582000000000011 /* CommandConnection.swift */,
+				F471A001D582000000000014 /* main.swift */,
+				DA0DE8B64E930587C8E01AAF /* PacketTunnelProvider.swift */,
+				F939A342D9876583C39CDF25 /* SingBoxPlatform.swift */,
+			);
+			path = ShadowcatTunnel;
+			sourceTree = "<group>";
+		};
+		E1E0D76C215778790012D78E = {
+			isa = PBXGroup;
+			children = (
+				B265F09330BBDAA800C8F88F /* Launch Screen.storyboard */,
+				E1E0D777215778790012D78E /* Shadowcat */,
+				E1911B8323674588000CF4A4 /* ShadowcatTunnel */,
+				E1E0D776215778790012D78E /* Products */,
+				B558242C45574FB7E2BCA9DE /* Frameworks */,
+				B07654114321000000000030 /* Resources/Localizable.xcstrings */,
+				D07049F5A3F74A57DB8FB1B0 /* TunnelConfiguration.swift */,
+				B07654114321000000000006 /* Resources/geoip-other.srs */,
+				B07654114321000000000005 /* Resources/geoip-cn.srs */,
+			);
+			sourceTree = "<group>";
+		};
+		E1E0D776215778790012D78E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E1E0D775215778790012D78E /* Shadowcat.app */,
+				F471A001D582000000000019 /* me.alvinzhu.Shadowcat.SystemTunnel.systemextension */,
+				E1911B8223674588000CF4A4 /* ShadowcatTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1E0D777215778790012D78E /* Shadowcat */ = {
+			isa = PBXGroup;
+			children = (
+				E1AB4B4D21E25DBB003CE774 /* Shadowcat.entitlements */,
+				B07654114321000000000088 /* Shadowcat-macOS.entitlements */,
+				2DBC884BE4C84784A974BFD2 /* AppIcon.icon */,
+				E1E0D77F2157787A0012D78E /* Assets.xcassets */,
+				E1E0D7842157787A0012D78E /* Info.plist */,
+				B07654114321000000000089 /* Info-macOS.plist */,
+				B07654114321000000000028 /* GeoIPData.swift */,
+				82336D3E0E8EFE1E6BB6519B /* ShadowcatApp.swift */,
+				B07654114321000000000004 /* TunnelDiagnostics.swift */,
+				B07654114321000000000003 /* RoutingView.swift */,
+				B07654114321000000000083 /* AppPresentation.swift */,
+				B07654114321000000000084 /* ConnectionView.swift */,
+				B07654114321000000000086 /* NodesView.swift */,
+				B076541143210000000000B0 /* BrandDesignSystem.swift */,
+				B076541143210000000000B1 /* MacDesignSystem.swift */,
+				B076541143210000000000B2 /* MacWorkspaceView.swift */,
+				B076541143210000000000B3 /* MacOverviewView.swift */,
+				B076541143210000000000B4 /* MacNodesView.swift */,
+				B076541143210000000000B5 /* MacRoutingView.swift */,
+				B076541143210000000000B6 /* MacActivityView.swift */,
+				B07654114321000000000002 /* ProxyStore.swift */,
+				B07654114321000000000001 /* ProxyConfiguration.swift */,
+				4D393EAB701C155B6BC57F8C /* TunnelController.swift */,
+			);
+			path = Shadowcat;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E1911B8123674588000CF4A4 /* ShadowcatTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1911B8B23674588000CF4A4 /* Build configuration list for PBXNativeTarget "ShadowcatTunnel" */;
+			buildPhases = (
+				E1911B7E23674588000CF4A4 /* Sources */,
+				E1911B7F23674588000CF4A4 /* Frameworks */,
+				E1911B8023674588000CF4A4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShadowcatTunnel;
+			productName = ShadowcatTunnel;
+			productReference = E1911B8223674588000CF4A4 /* ShadowcatTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E1E0D774215778790012D78E /* Shadowcat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1E0D7872157787A0012D78E /* Build configuration list for PBXNativeTarget "Shadowcat" */;
+			buildPhases = (
+				E1E0D771215778790012D78E /* Sources */,
+				E1E0D772215778790012D78E /* Frameworks */,
+				E1E0D773215778790012D78E /* Resources */,
+				E164C1222174F4C800752145 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E1911B8923674588000CF4A4 /* PBXTargetDependency */,
+			);
+			name = Shadowcat;
+			packageProductDependencies = (
+				F471A001D582000000000002 /* ShadowcatUpdater */,
+			);
+			productName = Shadowcat;
+			productReference = E1E0D775215778790012D78E /* Shadowcat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F471A001D58200000000001B /* ShadowcatSystemTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F471A001D58200000000001C /* Build configuration list for PBXNativeTarget "ShadowcatSystemTunnel" */;
+			buildPhases = (
+				F471A001D58200000000001D /* Sources */,
+				F471A001D58200000000001A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShadowcatSystemTunnel;
+			productName = me.alvinzhu.Shadowcat.SystemTunnel;
+			productReference = F471A001D582000000000019 /* me.alvinzhu.Shadowcat.SystemTunnel.systemextension */;
+			productType = "com.apple.product-type.system-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1E0D76D215778790012D78E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1150;
+				LastUpgradeCheck = 2720;
+				ORGANIZATIONNAME = Alvin;
+				TargetAttributes = {
+					E1911B8123674588000CF4A4 = {
+						CreatedOnToolsVersion = 11.1;
+					};
+					E1E0D774215778790012D78E = {
+						CreatedOnToolsVersion = 10.0;
+						LastSwiftMigration = 1030;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.BackgroundModes = {
+								enabled = 1;
+							};
+							com.apple.Keychain = {
+								enabled = 1;
+							};
+							com.apple.NetworkExtensions.iOS = {
+								enabled = 1;
+							};
+							com.apple.Push = {
+								enabled = 1;
+							};
+							com.apple.iCloud = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = E1E0D770215778790012D78E /* Build configuration list for PBXProject "Shadowcat" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			packageReferences = (
+				F471A001D582000000000003 /* XCLocalSwiftPackageReference "ShadowcatUpdater" */,
+			);
+			mainGroup = E1E0D76C215778790012D78E;
+			productRefGroup = E1E0D776215778790012D78E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E1E0D774215778790012D78E /* Shadowcat */,
+				F471A001D58200000000001B /* ShadowcatSystemTunnel */,
+				E1911B8123674588000CF4A4 /* ShadowcatTunnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E1911B8023674588000CF4A4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1E0D773215778790012D78E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B07654114321000000000031 /* Resources/Localizable.xcstrings in Resources */,
+				905C823689BD43FDA7508B25 /* AppIcon.icon in Resources */,
+				E1E0D7802157787A0012D78E /* Assets.xcassets in Resources */,
+				B0765411432100000000001A /* Resources/geoip-other.srs in Resources */,
+				B265F09430BBDAA800C8F88F /* Launch Screen.storyboard in Resources */,
+				B07654114321000000000019 /* Resources/geoip-cn.srs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E1911B7E23674588000CF4A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DFA7170E445E4D31D00D3545 /* PacketTunnelProvider.swift in Sources */,
+				57439B8B977856FEE0B44FD7 /* SingBoxPlatform.swift in Sources */,
+				5125500D2099785192330439 /* TunnelConfiguration.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1E0D771215778790012D78E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B07654114321000000000029 /* GeoIPData.swift in Sources */,
+				F471A001D582000000000010 /* CommandConnection.swift in Sources */,
+				81F25391B39576EBCC8CD2EA /* ShadowcatApp.swift in Sources */,
+				B07654114321000000000018 /* TunnelDiagnostics.swift in Sources */,
+				B07654114321000000000017 /* RoutingView.swift in Sources */,
+				B07654114321000000000081 /* AppPresentation.swift in Sources */,
+				B07654114321000000000082 /* ConnectionView.swift in Sources */,
+				B07654114321000000000085 /* NodesView.swift in Sources */,
+				B076541143210000000000A0 /* BrandDesignSystem.swift in Sources */,
+				B076541143210000000000A1 /* MacDesignSystem.swift in Sources */,
+				B076541143210000000000A2 /* MacWorkspaceView.swift in Sources */,
+				B076541143210000000000A3 /* MacOverviewView.swift in Sources */,
+				B076541143210000000000A4 /* MacNodesView.swift in Sources */,
+				B076541143210000000000A5 /* MacRoutingView.swift in Sources */,
+				B076541143210000000000A6 /* MacActivityView.swift in Sources */,
+				B07654114321000000000016 /* ProxyStore.swift in Sources */,
+				B07654114321000000000015 /* ProxyConfiguration.swift in Sources */,
+				B75BE603426CB9AC03A449A4 /* TunnelController.swift in Sources */,
+				2B7496A408C57585C518AE4D /* TunnelConfiguration.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F471A001D58200000000001D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F471A001D582000000000012 /* CommandConnection.swift in Sources */,
+				F471A001D582000000000013 /* main.swift in Sources */,
+				F471A001D582000000000015 /* PacketTunnelProvider.swift in Sources */,
+				F471A001D582000000000016 /* SingBoxPlatform.swift in Sources */,
+				F471A001D582000000000017 /* TunnelConfiguration.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E1911B8923674588000CF4A4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E1911B8123674588000CF4A4 /* ShadowcatTunnel */;
+			targetProxy = E1911B8823674588000CF4A4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E1911B8C23674588000CF4A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShadowcatTunnel/ShadowcatTunnel.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "ShadowcatTunnel/ShadowcatTunnel-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				"CURRENT_PROJECT_VERSION[sdk=macosx*]" = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				INFOPLIST_FILE = ShadowcatTunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				"MARKETING_VERSION[sdk=macosx*]" = 1.0.4;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lresolv",
+				);
+				"OTHER_LDFLAGS[sdk=iphone*]" = (
+					"$(inherited)",
+					"-framework",
+					UIKit,
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = me.alvinzhu.Shadowcat.ShadowcatTunnel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1911B8D23674588000CF4A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShadowcatTunnel/ShadowcatTunnel.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "ShadowcatTunnel/ShadowcatTunnel-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				"CURRENT_PROJECT_VERSION[sdk=macosx*]" = 6;
+				INFOPLIST_FILE = ShadowcatTunnel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				"MARKETING_VERSION[sdk=macosx*]" = 1.0.4;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lresolv",
+				);
+				"OTHER_LDFLAGS[sdk=iphone*]" = (
+					"$(inherited)",
+					"-framework",
+					UIKit,
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = me.alvinzhu.Shadowcat.ShadowcatTunnel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E1E0D7852157787A0012D78E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				"ARCHS[sdk=macosx*]" = arm64;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4Y65NZLKET;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				"OTHER_LDFLAGS[sdk=macosx*]" = (
+					"$(inherited)",
+					"-lbsm",
+					"-framework", AppKit,
+					"-framework", ApplicationServices,
+					"-framework", CoreText,
+					"-framework", IOUSBHost,
+					"-framework", SystemConfiguration,
+				);
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E1E0D7862157787A0012D78E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				"ARCHS[sdk=macosx*]" = arm64;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4Y65NZLKET;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				"OTHER_LDFLAGS[sdk=macosx*]" = (
+					"$(inherited)",
+					"-lbsm",
+					"-framework", AppKit,
+					"-framework", ApplicationServices,
+					"-framework", CoreText,
+					"-framework", IOUSBHost,
+					"-framework", SystemConfiguration,
+				);
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E1E0D7882157787A0012D78E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shadowcat/Shadowcat.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Shadowcat/Shadowcat-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				"CURRENT_PROJECT_VERSION[sdk=macosx*]" = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				INFOPLIST_FILE = Shadowcat/Info.plist;
+				"INFOPLIST_FILE[sdk=macosx*]" = "Shadowcat/Info-macOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				"MARKETING_VERSION[sdk=macosx*]" = 1.0.4;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = me.alvinzhu.Shadowcat;
+				PRODUCT_NAME = Shadowcat;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1E0D7892157787A0012D78E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shadowcat/Shadowcat.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Shadowcat/Shadowcat-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				"CURRENT_PROJECT_VERSION[sdk=macosx*]" = 6;
+				INFOPLIST_FILE = Shadowcat/Info.plist;
+				"INFOPLIST_FILE[sdk=macosx*]" = "Shadowcat/Info-macOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				"MARKETING_VERSION[sdk=macosx*]" = 1.0.4;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = me.alvinzhu.Shadowcat;
+				PRODUCT_NAME = Shadowcat;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F471A001D58200000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShadowcatTunnel/SystemExtension/ShadowcatSystemTunnel.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 6;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShadowcatTunnel/SystemExtension/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.4;
+				OTHER_LDFLAGS = ("$(inherited)", "-lresolv");
+				PRODUCT_BUNDLE_IDENTIFIER = me.alvinzhu.Shadowcat.SystemTunnel;
+				PRODUCT_MODULE_NAME = ShadowcatSystemTunnel;
+				PRODUCT_NAME = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) SHADOWCAT_SYSTEM_EXTENSION";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = systemextension;
+			};
+			name = Debug;
+		};
+		F471A001D58200000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShadowcatTunnel/SystemExtension/ShadowcatSystemTunnel.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 6;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShadowcatTunnel/SystemExtension/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.4;
+				OTHER_LDFLAGS = ("$(inherited)", "-lresolv");
+				PRODUCT_BUNDLE_IDENTIFIER = me.alvinzhu.Shadowcat.SystemTunnel;
+				PRODUCT_MODULE_NAME = ShadowcatSystemTunnel;
+				PRODUCT_NAME = "$(PRODUCT_BUNDLE_IDENTIFIER)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) SHADOWCAT_SYSTEM_EXTENSION";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = systemextension;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E1911B8B23674588000CF4A4 /* Build configuration list for PBXNativeTarget "ShadowcatTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1911B8C23674588000CF4A4 /* Debug */,
+				E1911B8D23674588000CF4A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E1E0D770215778790012D78E /* Build configuration list for PBXProject "Shadowcat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1E0D7852157787A0012D78E /* Debug */,
+				E1E0D7862157787A0012D78E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E1E0D7872157787A0012D78E /* Build configuration list for PBXNativeTarget "Shadowcat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1E0D7882157787A0012D78E /* Debug */,
+				E1E0D7892157787A0012D78E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F471A001D58200000000001C /* Build configuration list for PBXNativeTarget "ShadowcatSystemTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F471A001D58200000000001E /* Debug */,
+				F471A001D58200000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		F471A001D582000000000003 /* XCLocalSwiftPackageReference "ShadowcatUpdater" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ShadowcatUpdater;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F471A001D582000000000002 /* ShadowcatUpdater */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F471A001D582000000000003 /* XCLocalSwiftPackageReference "ShadowcatUpdater" */;
+			productName = ShadowcatUpdater;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E1E0D76D215778790012D78E /* Project object */;
+}

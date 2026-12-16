@@ -1,0 +1,85 @@
+Backport the Go 1.27 heap profile record layout from sing-box v1.14.8.
+https://github.com/SagerNet/sing-box/tree/v1.14.8/experimental/libbox/internal/oomprofile
+
+diff --git a/experimental/libbox/internal/oomprofile/oomprofile.go b/experimental/libbox/internal/oomprofile/oomprofile.go
+--- a/experimental/libbox/internal/oomprofile/oomprofile.go
++++ b/experimental/libbox/internal/oomprofile/oomprofile.go
+@@ -18,17 +18,7 @@
+ 	Stack []uintptr
+ }
+ 
+-type memProfileRecord struct {
+-	AllocBytes, FreeBytes     int64
+-	AllocObjects, FreeObjects int64
+-	Stack                     []uintptr
+-}
+-
+-func (r *memProfileRecord) InUseBytes() int64 {
+-	return r.AllocBytes - r.FreeBytes
+-}
+-
+-func (r *memProfileRecord) InUseObjects() int64 {
++func (r *memProfileRecord) inUseObjects() int64 {
+ 	return r.AllocObjects - r.FreeObjects
+ }
+ 
+@@ -336,12 +326,12 @@
+ 			hideRuntime = false
+ 		}
+ 
+-		values[0], values[1] = scaleHeapSample(record.AllocObjects, record.AllocBytes, rate)
+-		values[2], values[3] = scaleHeapSample(record.InUseObjects(), record.InUseBytes(), rate)
++		values[0], values[1] = scaleHeapSample(record.AllocObjects, record.allocBytes(), rate)
++		values[2], values[3] = scaleHeapSample(record.inUseObjects(), record.inUseBytes(), rate)
+ 
+ 		var blockSize int64
+ 		if record.AllocObjects > 0 {
+-			blockSize = record.AllocBytes / record.AllocObjects
++			blockSize = record.allocBytes() / record.AllocObjects
+ 		}
+ 		builder.pbSample(values, locs, func() {
+ 			if blockSize != 0 {
+diff --git a/experimental/libbox/internal/oomprofile/record_go126.go b/experimental/libbox/internal/oomprofile/record_go126.go
+new file mode 100644
+--- /dev/null
++++ b/experimental/libbox/internal/oomprofile/record_go126.go
+@@ -0,0 +1,17 @@
++//go:build (darwin || linux || windows) && !go1.27
++
++package oomprofile
++
++type memProfileRecord struct {
++	AllocBytes, FreeBytes     int64
++	AllocObjects, FreeObjects int64
++	Stack                     []uintptr
++}
++
++func (r *memProfileRecord) allocBytes() int64 {
++	return r.AllocBytes
++}
++
++func (r *memProfileRecord) inUseBytes() int64 {
++	return r.AllocBytes - r.FreeBytes
++}
+diff --git a/experimental/libbox/internal/oomprofile/record_go127.go b/experimental/libbox/internal/oomprofile/record_go127.go
+new file mode 100644
+--- /dev/null
++++ b/experimental/libbox/internal/oomprofile/record_go127.go
+@@ -0,0 +1,17 @@
++//go:build (darwin || linux || windows) && go1.27
++
++package oomprofile
++
++type memProfileRecord struct {
++	ObjectSize                int64
++	AllocObjects, FreeObjects int64
++	Stack                     []uintptr
++}
++
++func (r *memProfileRecord) allocBytes() int64 {
++	return r.AllocObjects * r.ObjectSize
++}
++
++func (r *memProfileRecord) inUseBytes() int64 {
++	return r.inUseObjects() * r.ObjectSize
++}
